@@ -14,107 +14,153 @@
 </head>
 <body>
 
-  <header>
-    <a class="wordmark" href="/" aria-label="Anno home">
+  <div class="topbar">
+    <a class="wordmark" href="index.html" aria-label="Anno home">
       <svg class="wordmark-star" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <polygon points="20,0 23.2,20 20,40 16.8,20" fill="#B8946A" />
         <polygon points="0,20 20,23.2 40,20 20,16.8" fill="#B8946A" fill-opacity="0.7" />
       </svg>
       <span class="wordmark-text">Anno</span>
     </a>
-
-    <span class="eyebrow">Section 02</span>
-    <h1 class="display">Privacy <span class="accent">Policy</span></h1>
-  </header>
+    <span class="topbar-eyebrow">II · Privacy</span>
+  </div>
 
   <main>
 
     <a class="back-link" href="index.html">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M19 12H5M12 19l-7-7 7-7" />
       </svg>
-      <span>Back to overview</span>
+      <span>Index</span>
     </a>
 
-    <p class="last-updated">Last updated 24 May 2026</p>
+    <section class="display-block">
+      <h1 class="display">Privacy <span class="accent">Policy</span></h1>
+      <p class="lede">
+        Anno is designed so there is almost nothing to disclose. This page spells out what that means in practice.
+      </p>
+    </section>
+
+    <div class="prose-meta">
+      <span>Last updated 24 May 2026</span>
+      <span>Section II</span>
+    </div>
 
     <article class="prose">
 
-      <h2><span class="num">01</span>About Anno</h2>
-      <p>
-        Anno is a goal planner for iPhone, made by Bru-Labs. It is designed to be calm, private, and self-contained. The app stores your goals and tasks on your device and, if you choose, syncs them through your personal iCloud account. There is no Anno account, no sign-up, and no server that holds your data.
-      </p>
+      <section>
+        <span class="section-num">i</span>
+        <div class="section-body">
+          <h2>About Anno</h2>
+          <p>
+            Anno is a goal planner for iPhone. It is designed to be calm, private, and self-contained. The app stores your goals and tasks on your device and, if you choose, syncs them through your personal iCloud account. There is no Anno account, no sign-up, and no server that holds your data.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">02</span>Information we collect</h2>
-      <p>
-        We do not collect personal information about you. Specifically, Anno does not ask you for:
-      </p>
-      <ul>
-        <li>A name, email address, or phone number.</li>
-        <li>A login, password, or account of any kind.</li>
-        <li>Location data, contacts, photos, or microphone access.</li>
-        <li>Analytics events, usage telemetry, or device identifiers used for tracking.</li>
-      </ul>
-      <p>
-        The goals, tasks, and notes you create in Anno are written to a local database on your device. We do not see them, and we have no way to access them.
-      </p>
+      <section>
+        <span class="section-num">ii</span>
+        <div class="section-body">
+          <h2>Information we collect</h2>
+          <p>We do not collect personal information about you. Specifically, Anno does not ask you for:</p>
+          <ul>
+            <li>A name, email address, or phone number.</li>
+            <li>A login, password, or account of any kind.</li>
+            <li>Location data, contacts, photos, or microphone access.</li>
+            <li>Analytics events, usage telemetry, or device identifiers used for tracking.</li>
+          </ul>
+          <p>
+            The goals, tasks, and notes you create in Anno are written to a local database on your device. We do not see them, and we have no way to access them.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">03</span>iCloud sync</h2>
-      <p>
-        If you are signed into iCloud on your device, Anno can sync your data across the devices on your Apple ID using Apple's CloudKit service. Your content is stored inside your own private iCloud container.
-      </p>
-      <p>
-        That container is operated by Apple, governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>, and is not visible to Bru-Labs. We have no server, no admin console, and no mechanism for retrieving the contents of your iCloud container. If you disable iCloud for Anno, your data stays on the device.
-      </p>
+      <section>
+        <span class="section-num">iii</span>
+        <div class="section-body">
+          <h2>iCloud sync</h2>
+          <p>
+            If you are signed into iCloud on your device, Anno can sync your data across the devices on your Apple ID using Apple's CloudKit service. Your content is stored inside your own private iCloud container.
+          </p>
+          <p>
+            That container is operated by Apple, governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>, and is not visible to us. We have no server, no admin console, and no mechanism for retrieving the contents of your iCloud container. If you disable iCloud for Anno, your data stays on the device.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">04</span>Third parties</h2>
-      <p>
-        Anno does not embed third-party analytics, advertising, attribution, or crash-reporting software. There are no SDKs from Facebook, Google, Mixpanel, Amplitude, Segment, Adjust, Branch, or any other vendor in the version of the app you install from the App Store.
-      </p>
-      <p>
-        If a future version of Anno introduces a third party for any reason, we will update this page before that version ships and call out the change in the App Store release notes.
-      </p>
+      <section>
+        <span class="section-num">iv</span>
+        <div class="section-body">
+          <h2>Third parties</h2>
+          <p>
+            Anno does not embed third-party analytics, advertising, attribution, or crash-reporting software. There are no SDKs from Facebook, Google, Mixpanel, Amplitude, Segment, Adjust, Branch, or any other vendor in the version of the app you install from the App Store.
+          </p>
+          <p>
+            If a future version of Anno introduces a third party for any reason, we will update this page before that version ships and call out the change in the App Store release notes.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">05</span>App Store and device data</h2>
-      <p>
-        Apple provides Bru-Labs with aggregated, anonymous information about App Store activity, such as download counts and crash statistics from devices that opt in to sharing diagnostics with developers. This information is handled by Apple under their terms and does not identify you to us. You can review and adjust what you share with developers under <em>Settings</em>, <em>Privacy &amp; Security</em>, <em>Analytics &amp; Improvements</em> on your device.
-      </p>
+      <section>
+        <span class="section-num">v</span>
+        <div class="section-body">
+          <h2>App Store and device data</h2>
+          <p>
+            Apple provides Anno's developer with aggregated, anonymous information about App Store activity, such as download counts and crash statistics from devices that opt in to sharing diagnostics with developers. This information is handled by Apple under their terms and does not identify you to us. You can review and adjust what you share with developers under <em>Settings</em>, <em>Privacy &amp; Security</em>, <em>Analytics &amp; Improvements</em> on your device.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">06</span>Children</h2>
-      <p>
-        Anno is not directed at children under the age of 13, and we do not knowingly collect information from children. Because the app does not collect personal information from anyone, this is straightforward in practice.
-      </p>
+      <section>
+        <span class="section-num">vi</span>
+        <div class="section-body">
+          <h2>Children</h2>
+          <p>
+            Anno is not directed at children under the age of 13, and we do not knowingly collect information from children. Because the app does not collect personal information from anyone, this is straightforward in practice.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">07</span>Your rights</h2>
-      <p>
-        Since your content lives only on your devices and in your personal iCloud, you control it directly. To delete your data, delete the app or remove individual items inside it. To stop syncing, disable iCloud for Anno in your device settings.
-      </p>
-      <p>
-        If you have a privacy question or request, write to <a href="mailto:info.brulabs@gmail.com">info.brulabs@gmail.com</a> and we will respond within a reasonable time.
-      </p>
+      <section>
+        <span class="section-num">vii</span>
+        <div class="section-body">
+          <h2>Your rights</h2>
+          <p>
+            Since your content lives only on your devices and in your personal iCloud, you control it directly. To delete your data, delete the app or remove individual items inside it. To stop syncing, disable iCloud for Anno in your device settings.
+          </p>
+          <p>
+            If you have a privacy question or request, write to <a href="mailto:info.brulabs@gmail.com">info.brulabs@gmail.com</a> and we will respond within a reasonable time.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">08</span>Changes to this policy</h2>
-      <p>
-        We may update this policy as the app evolves. When we do, we will revise the date at the top of this page. Material changes will be summarized in the App Store release notes for the version that introduces them.
-      </p>
+      <section>
+        <span class="section-num">viii</span>
+        <div class="section-body">
+          <h2>Changes to this policy</h2>
+          <p>
+            We may update this policy as the app evolves. When we do, we will revise the date at the top of this page. Material changes will be summarized in the App Store release notes for the version that introduces them.
+          </p>
+        </div>
+      </section>
 
-      <h2><span class="num">09</span>Contact</h2>
-      <p>
-        Questions, feedback, or privacy requests are welcome at <a href="mailto:info.brulabs@gmail.com">info.brulabs@gmail.com</a>. You can also use the <a href="contact.html">contact page</a>.
-      </p>
+      <section>
+        <span class="section-num">ix</span>
+        <div class="section-body">
+          <h2>Contact</h2>
+          <p>
+            Questions, feedback, or privacy requests are welcome at <a href="mailto:info.brulabs@gmail.com">info.brulabs@gmail.com</a>. You can also use the <a href="contact.html">contact page</a>.
+          </p>
+        </div>
+      </section>
 
     </article>
 
   </main>
 
   <footer>
-    <div class="footer-star">
-      <svg width="22" height="22" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <polygon points="20,0 23.2,20 20,40 16.8,20" fill="#B8946A" />
-        <polygon points="0,20 20,23.2 40,20 20,16.8" fill="#B8946A" fill-opacity="0.7" />
-      </svg>
-    </div>
-    <p>&copy; 2026 Bru-Labs. All rights reserved.</p>
+    <span class="footer-mark">Anno</span>
+    <span class="footer-meta">&copy; 2026 · All rights reserved</span>
   </footer>
 
 </body>
