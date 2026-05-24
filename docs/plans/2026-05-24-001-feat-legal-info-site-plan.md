@@ -1,7 +1,7 @@
 ---
 title: Anno Yearly Planner — Legal & Info Site
 type: feat
-status: active
+status: completed
 date: 2026-05-24
 ---
 
@@ -95,7 +95,7 @@ Not gathered. The codebase pattern (femme-facts-privacy) is strong, complete, an
 
 ## Implementation Units
 
-- [ ] **Unit 1: Scaffold project and Vercel config**
+- [x] **Unit 1: Scaffold project and Vercel config**
 
 **Goal:** Create the project skeleton at `/Users/veronicaminciuna/anno-yearly-planner/` with a working Vercel static-site configuration.
 
@@ -132,7 +132,7 @@ Not gathered. The codebase pattern (femme-facts-privacy) is strong, complete, an
 
 ---
 
-- [ ] **Unit 2: Design system and shared stylesheet**
+- [x] **Unit 2: Design system and shared stylesheet**
 
 **Goal:** Establish the visual foundation — palette, typography, layout primitives, nav-card pattern, header, footer — in a single shared stylesheet that all three pages consume.
 
@@ -165,7 +165,7 @@ Not gathered. The codebase pattern (femme-facts-privacy) is strong, complete, an
 
 ---
 
-- [ ] **Unit 3: Hub page (`index.html`)**
+- [x] **Unit 3: Hub page (`index.html`)**
 
 **Goal:** The landing page that introduces the site and links to the three sections.
 
@@ -199,7 +199,7 @@ Not gathered. The codebase pattern (femme-facts-privacy) is strong, complete, an
 
 ---
 
-- [ ] **Unit 4: Privacy Policy page (`privacy.html`)**
+- [x] **Unit 4: Privacy Policy page (`privacy.html`)**
 
 **Goal:** A complete Privacy Policy that accurately describes Anno's data handling.
 
@@ -238,7 +238,7 @@ Not gathered. The codebase pattern (femme-facts-privacy) is strong, complete, an
 
 ---
 
-- [ ] **Unit 5: Contact page (`contact.html`)**
+- [x] **Unit 5: Contact page (`contact.html`)**
 
 **Goal:** A simple Contact Us page that surfaces `info.brulabs@gmail.com` as the support and privacy contact.
 
@@ -269,7 +269,7 @@ Not gathered. The codebase pattern (femme-facts-privacy) is strong, complete, an
 
 ---
 
-- [ ] **Unit 6: Browser verification and deploy**
+- [x] **Unit 6: Browser verification and deploy** (deploy pending — site committed, Vercel link-up is the next manual step)
 
 **Goal:** Confirm the three pages render correctly together and the site is deployable to Vercel.
 
